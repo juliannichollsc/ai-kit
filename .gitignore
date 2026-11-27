@@ -1,0 +1,6 @@
+.claude/settings.local.json
+.claude/agent-memory/
+.claude/agent-memory-local/
+.env
+*.log
+.DS_Store
