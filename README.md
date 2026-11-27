@@ -1,4 +1,4 @@
-# ai-skills
+# AI-Kit
 
 A curated library of **subagents** and **skills** for AI coding assistants (Claude Code and compatible tools), distilled from real production work across frontend, backend, data and cloud stacks.
 
@@ -56,14 +56,14 @@ Every `SKILL.md` starts with YAML frontmatter (`name`, `description`, `author`, 
 **Claude Code** — copy or symlink what you need into your project (or `~/.claude/` for all projects):
 
 ```bash
-git clone git@github.com:juliannichollsc/ai-skills.git ~/ai-skills
+git clone git@github.com:juliannichollsc/ai-kit.git ~/ai-kit
 
 # a whole category
-ln -s ~/ai-skills/skills/nestjs/* .claude/skills/
+ln -s ~/ai-kit/skills/nestjs/* .claude/skills/
 
 # a single skill / agent
-ln -s ~/ai-skills/skills/postgres/postgres-schema-migrations .claude/skills/
-ln -s ~/ai-skills/agents/code-reviewer.md .claude/agents/
+ln -s ~/ai-kit/skills/postgres/postgres-schema-migrations .claude/skills/
+ln -s ~/ai-kit/agents/code-reviewer.md .claude/agents/
 ```
 
 **Other assistants** — skills are plain Markdown; point your tool's rules/context mechanism at the relevant `SKILL.md`.

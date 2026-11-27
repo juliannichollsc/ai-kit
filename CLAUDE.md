@@ -1,4 +1,4 @@
-# ai-skills
+# AI-Kit
 
 Librería personal de agentes especialistas y skills para proyectos TypeScript — React, React Native, Angular, Web Components (frontend), NestJS/TypeORM (backend), Odoo e infraestructura AWS con Terraform. Diseñada para ser consumida como fuente de subagentes y skills desde proyectos que la referencian.
 
@@ -65,8 +65,8 @@ En el `CLAUDE.md` del proyecto consumidor, apunta a los agentes y skills de esta
 
 ```markdown
 ## Agentes
-Agent definitions: `<ruta-a-ai-skills>/agents/`
+Agent definitions: `<ruta-a-ai-kit>/agents/`
 
 ## Skills de referencia
-- NestJS: `<ruta-a-ai-skills>/skills/nestjs/`
+- NestJS: `<ruta-a-ai-kit>/skills/nestjs/`
 ```
